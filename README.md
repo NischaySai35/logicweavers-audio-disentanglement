@@ -160,4 +160,3 @@ On a GPU, try a larger model with `--dim 384 --depth 10 --decode 48 --steps 4000
 
 Pretrained and frozen: [HuBERT-Soft](https://github.com/bshall/hubert) and [HiFi-GAN](https://github.com/bshall/hifigan) (MIT), [Resemblyzer](https://github.com/resemble-ai/Resemblyzer) (Apache-2.0). Evaluation only: Whisper base.en and CAM++ through [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx). Data: [CREMA-D](https://github.com/CheyneyComputerScience/CREMA-D) (ODbL), [ESC-50](https://github.com/karolpiczak/ESC-50) (CC BY-NC), Piper LibriTTS-R voices (CC BY 4.0). ESC-50 is non-commercial, so these weights are for research and education. Font: Schibsted Grotesk (OFL). Licences of bundled third-party code are in `fmad/third_party/`.
 
-The code was developed with AI assistance (Claude). The narration in the demo video is a synthetic voice.
