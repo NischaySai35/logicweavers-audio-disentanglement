@@ -1,0 +1,9 @@
+# demo and command-line tool (Python 3.10 to 3.13, Windows, macOS or Linux)
+torch>=2.4
+numpy
+scipy
+soundfile
+librosa
+pyworld==0.3.5       # has ready-made Windows builds
+setuptools<80        # pyworld needs pkg_resources
+sherpa-onnx          # optional: shows the recognised words on screen

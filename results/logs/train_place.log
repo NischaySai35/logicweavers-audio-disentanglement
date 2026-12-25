@@ -1,0 +1,10 @@
+0 held-out loss 0.630 scene 91.5% | 1s
+500 held-out loss 0.232 scene 98.1% | 31s
+1000 held-out loss 0.220 scene 98.5% | 62s
+1500 held-out loss 0.223 scene 98.4% | 91s
+2000 held-out loss 0.221 scene 98.3% | 124s
+2500 held-out loss 0.215 scene 98.1% | 157s
+3000 held-out loss 0.216 scene 98.5% | 189s
+3500 held-out loss 0.216 scene 98.7% | 224s
+3999 held-out loss 0.216 scene 98.7% | 258s
+updated checkpoints/fmad.pt

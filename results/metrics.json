@@ -1,0 +1,5507 @@
+{
+ "ckpt": "fmad.pt",
+ "probes": {
+  "content": {
+   "sem": {
+    "acc": 0.9908925318761385,
+    "f1": 0.9012691195029031,
+    "ce": 0.041147250682115555
+   },
+   "spk": {
+    "acc": 0.2604735883424408,
+    "f1": 0.13892955483812208,
+    "ce": 2.1798832416534424
+   },
+   "style": {
+    "acc": 0.3324225865209472,
+    "f1": 0.29368868204334164,
+    "ce": 1.9034759998321533
+   },
+   "bg": {
+    "acc": 0.24043715846994534,
+    "f1": 0.05550648368273179,
+    "ce": 2.2195754051208496
+   },
+   "raw": {
+    "acc": 0.9754098360655737,
+    "f1": 0.8872581201687182,
+    "ce": 0.10242491960525513
+   }
+  },
+  "speaker": {
+   "sem": {
+    "acc": 0.21171875,
+    "f1": 0.21170680516133325,
+    "ce": 3.4335718631744383
+   },
+   "spk": {
+    "acc": 0.5765625,
+    "f1": 0.572124850273936,
+    "ce": 1.2294215440750123
+   },
+   "style": {
+    "acc": 0.30234375,
+    "f1": 0.29205462627328166,
+    "ce": 2.2053234577178955
+   },
+   "bg": {
+    "acc": 0.09296875,
+    "f1": 0.08404083187558335,
+    "ce": 2.773260307312012
+   },
+   "raw": {
+    "acc": 0.9203125,
+    "f1": 0.919717955300414,
+    "ce": 0.2848845660686493
+   }
+  },
+  "gender": {
+   "sem": {
+    "acc": 0.59140625,
+    "f1": 0.5907045220962943,
+    "ce": 0.8440464735031128
+   },
+   "spk": {
+    "acc": 0.92890625,
+    "f1": 0.9288791195371771,
+    "ce": 0.3019886314868927
+   },
+   "style": {
+    "acc": 0.6625,
+    "f1": 0.6613681959478824,
+    "ce": 0.6264480948448181
+   },
+   "bg": {
+    "acc": 0.525,
+    "f1": 0.45868945868945865,
+    "ce": 0.6933592557907104
+   },
+   "raw": {
+    "acc": 0.8953125,
+    "f1": 0.8953125,
+    "ce": 0.2908688187599182
+   }
+  },
+  "emotion": {
+   "sem": {
+    "acc": 0.321875,
+    "f1": 0.3205742306260681,
+    "ce": 2.038334846496582
+   },
+   "spk": {
+    "acc": 0.228125,
+    "f1": 0.2240456764583226,
+    "ce": 1.7872816324234009
+   },
+   "style": {
+    "acc": 0.37421875,
+    "f1": 0.3672235133502366,
+    "ce": 1.5668293237686157
+   },
+   "bg": {
+    "acc": 0.19296875,
+    "f1": 0.16800111105533178,
+    "ce": 1.803650140762329
+   },
+   "raw": {
+    "acc": 0.48515625,
+    "f1": 0.4847868653283193,
+    "ce": 1.5359480381011963
+   }
+  },
+  "scene": {
+   "sem": {
+    "acc": 0.35,
+    "f1": 0.3492251993486016,
+    "ce": 1.5015958547592163
+   },
+   "spk": {
+    "acc": 0.3671875,
+    "f1": 0.36654122212044576,
+    "ce": 1.3342857360839844
+   },
+   "style": {
+    "acc": 0.45703125,
+    "f1": 0.45304945022993753,
+    "ce": 1.1971750259399414
+   },
+   "bg": {
+    "acc": 0.95390625,
+    "f1": 0.9540583119977593,
+    "ce": 0.1875855177640915
+   },
+   "raw": {
+    "acc": 0.8828125,
+    "f1": 0.8834962909885998,
+    "ce": 0.32270658016204834
+   }
+  }
+ },
+ "chance": {
+  "content": 0.23588342440801457,
+  "speaker": 0.0625,
+  "gender": 0.5,
+  "emotion": 0.1796875,
+  "scene": 0.265625
+ },
+ "normalised_mi": {
+  "content": {
+   "sem": 0.9815009026623039,
+   "spk": 0.019961926892802125,
+   "style": 0.14422987642845778,
+   "bg": 0.002117011780491726
+  },
+  "speaker": {
+   "sem": 0.0,
+   "spk": 0.5565799088002319,
+   "style": 0.2045976959985726,
+   "bg": 0.0
+  },
+  "gender": {
+   "sem": 0.0,
+   "spk": 0.5643224989490152,
+   "style": 0.09622644019304187,
+   "bg": 0.0
+  },
+  "emotion": {
+   "sem": 0.0,
+   "spk": 0.0014333497633467057,
+   "style": 0.1246015843587303,
+   "bg": 0.0
+  },
+  "scene": {
+   "sem": 0.0,
+   "spk": 0.0367602243471815,
+   "style": 0.1357423884422293,
+   "bg": 0.8645793572094156
+  }
+ },
+ "mig": {
+  "content": 0.8372710262338462,
+  "speaker": 0.3519822128016593,
+  "gender": 0.4680960587559733,
+  "emotion": 0.12316823459538359,
+  "scene": 0.7288369687671863
+ },
+ "sap": {
+  "content": 0.6584699453551912,
+  "speaker": 0.27421874999999996,
+  "gender": 0.26640625000000007,
+  "emotion": 0.05234374999999997,
+  "scene": 0.49687499999999996
+ },
+ "mig_mean": 0.5018709002308097,
+ "sap_mean": 0.3496627390710382,
+ "n_probe": {
+  "train": 3344,
+  "test": 1280
+ },
+ "distance_correlation": {
+  "sem-spk": {
+   "value": 0.02062983810901642,
+   "independent_floor": -0.001508185756392777
+  },
+  "sem-style": {
+   "value": 0.01919376663863659,
+   "independent_floor": -0.00011184165487065911
+  },
+  "sem-bg": {
+   "value": 0.006670184433460236,
+   "independent_floor": 0.001846799161285162
+  },
+  "spk-style": {
+   "value": 0.043627407401800156,
+   "independent_floor": -0.0035309181548655033
+  },
+  "spk-bg": {
+   "value": 0.0015422541182488203,
+   "independent_floor": -0.0030457843095064163
+  },
+  "style-bg": {
+   "value": 0.06301333010196686,
+   "independent_floor": -0.0017191837541759014
+  }
+ },
+ "rir": {
+  "n": 960,
+  "t60_mae_s": 0.12198390066623688,
+  "t60_rel_error": 0.13751466572284698,
+  "t60_corr": 0.956748810040951,
+  "t60_mae_baseline_s": 0.6115978360176086,
+  "drr_mae_db": 2.3697445392608643,
+  "noise_mae_db": 8.801000595092773,
+  "scatter": {
+   "true": [
+    0.4729999899864197,
+    0.414000004529953,
+    1.3450000286102295,
+    1.8200000524520874,
+    0.27000001072883606,
+    1.097000002861023,
+    2.0280001163482666,
+    2.061000108718872,
+    0.5170000195503235,
+    1.7879999876022339,
+    1.1770000457763672,
+    0.27000001072883606,
+    1.784000039100647,
+    0.28999999165534973,
+    1.7799999713897705,
+    1.1510000228881836,
+    0.45899999141693115,
+    0.49000000953674316,
+    0.4129999876022339,
+    0.42800000309944153,
+    0.4790000021457672,
+    0.32199999690055847,
+    0.32199999690055847,
+    1.6929999589920044,
+    1.8519999980926514,
+    0.382999986410141,
+    1.7649999856948853,
+    1.8459999561309814,
+    0.40299999713897705,
+    0.40299999713897705,
+    1.8459999561309814,
+    2.061000108718872,
+    1.7790000438690186,
+    0.460999995470047,
+    1.7910000085830688,
+    1.7649999856948853,
+    1.7649999856948853,
+    2.061000108718872,
+    1.8200000524520874,
+    2.0280001163482666,
+    1.3450000286102295,
+    0.49300000071525574,
+    0.460999995470047,
+    0.3840000033378601,
+    0.49300000071525574,
+    1.7910000085830688,
+    0.5170000195503235,
+    0.5170000195503235,
+    0.49300000071525574,
+    2.0280001163482666,
+    2.0280001163482666,
+    1.8519999980926514,
+    1.3450000286102295,
+    1.6929999589920044,
+    1.8519999980926514,
+    0.4790000021457672,
+    1.6929999589920044,
+    0.45899999141693115,
+    0.28999999165534973,
+    1.1510000228881836,
+    0.4790000021457672,
+    0.28999999165534973,
+    1.7910000085830688,
+    1.7790000438690186,
+    2.061000108718872,
+    1.4589999914169312,
+    1.1770000457763672,
+    1.777999997138977,
+    1.8519999980926514,
+    0.460999995470047,
+    0.531000018119812,
+    2.0280001163482666,
+    1.3450000286102295,
+    1.2519999742507935,
+    1.2519999742507935,
+    0.257999986410141,
+    0.382999986410141,
+    0.28999999165534973,
+    1.777999997138977,
+    1.097000002861023,
+    1.8459999561309814,
+    1.1510000228881836,
+    0.40299999713897705,
+    1.8459999561309814,
+    1.784000039100647,
+    1.097000002861023,
+    1.7879999876022339,
+    0.414000004529953,
+    1.097000002861023,
+    1.777999997138977,
+    1.3450000286102295,
+    1.7790000438690186,
+    1.3450000286102295,
+    1.4589999914169312,
+    1.8200000524520874,
+    0.4729999899864197,
+    1.7649999856948853,
+    0.414000004529953,
+    2.061000108718872,
+    1.8519999980926514,
+    1.2519999742507935,
+    0.36000001430511475,
+    0.531000018119812,
+    1.7799999713897705,
+    1.7910000085830688,
+    1.7910000085830688,
+    0.27000001072883606,
+    0.531000018119812,
+    1.1699999570846558,
+    0.5170000195503235,
+    0.49300000071525574,
+    0.414000004529953,
+    1.6929999589920044,
+    0.5170000195503235,
+    1.7799999713897705,
+    0.3840000033378601,
+    1.7910000085830688,
+    1.7910000085830688,
+    1.097000002861023,
+    0.4129999876022339,
+    0.32199999690055847,
+    0.45899999141693115,
+    1.6929999589920044,
+    0.49000000953674316,
+    0.27000001072883606,
+    0.27000001072883606,
+    1.4589999914169312,
+    2.0280001163482666,
+    1.7879999876022339,
+    1.3450000286102295,
+    0.414000004529953,
+    0.257999986410141,
+    0.49300000071525574,
+    1.1510000228881836,
+    1.7649999856948853,
+    0.27000001072883606,
+    0.45899999141693115,
+    1.8200000524520874,
+    2.0280001163482666,
+    1.4589999914169312,
+    0.382999986410141,
+    2.061000108718872,
+    0.382999986410141,
+    0.414000004529953,
+    0.460999995470047,
+    1.7799999713897705,
+    0.257999986410141,
+    1.7879999876022339,
+    0.40299999713897705,
+    0.414000004529953,
+    0.5170000195503235,
+    1.1699999570846558,
+    0.45899999141693115,
+    1.8519999980926514,
+    2.061000108718872,
+    0.49000000953674316,
+    1.777999997138977,
+    0.49000000953674316,
+    1.7799999713897705,
+    1.7799999713897705,
+    0.49300000071525574,
+    1.1699999570846558,
+    0.38999998569488525,
+    1.6929999589920044,
+    1.8519999980926514,
+    1.1770000457763672,
+    0.257999986410141,
+    0.36000001430511475,
+    1.6929999589920044,
+    0.4129999876022339,
+    1.8200000524520874,
+    0.460999995470047,
+    0.382999986410141,
+    1.8200000524520874,
+    1.777999997138977,
+    1.6929999589920044,
+    0.3840000033378601,
+    1.7799999713897705,
+    1.7649999856948853,
+    0.36000001430511475,
+    1.1699999570846558,
+    2.0280001163482666,
+    1.3450000286102295,
+    1.8519999980926514,
+    0.42800000309944153,
+    1.7799999713897705,
+    1.1699999570846558,
+    1.777999997138977,
+    1.3450000286102295,
+    0.42800000309944153,
+    1.7649999856948853,
+    0.531000018119812,
+    2.061000108718872,
+    1.2519999742507935,
+    1.097000002861023,
+    0.5170000195503235,
+    1.784000039100647,
+    0.4729999899864197,
+    1.4589999914169312,
+    0.414000004529953,
+    0.38999998569488525,
+    0.531000018119812,
+    1.097000002861023,
+    0.460999995470047,
+    1.1770000457763672,
+    1.777999997138977,
+    0.32199999690055847,
+    0.49300000071525574,
+    1.7799999713897705,
+    0.45899999141693115,
+    1.1699999570846558,
+    1.784000039100647,
+    0.3840000033378601,
+    1.1770000457763672,
+    1.7799999713897705,
+    0.27000001072883606,
+    0.32199999690055847,
+    1.8519999980926514,
+    0.27000001072883606,
+    1.7790000438690186,
+    1.8200000524520874,
+    0.27000001072883606,
+    0.36000001430511475,
+    0.531000018119812,
+    1.1770000457763672,
+    0.4790000021457672,
+    1.6929999589920044,
+    1.1510000228881836,
+    0.5170000195503235,
+    0.40299999713897705,
+    0.49000000953674316,
+    0.45899999141693115,
+    1.2519999742507935,
+    0.257999986410141,
+    1.8519999980926514,
+    1.7799999713897705,
+    1.7649999856948853,
+    0.257999986410141,
+    0.414000004529953,
+    1.7649999856948853,
+    1.784000039100647,
+    1.784000039100647,
+    0.4790000021457672,
+    1.7790000438690186,
+    0.4129999876022339,
+    0.45899999141693115,
+    1.784000039100647,
+    0.460999995470047,
+    1.7790000438690186,
+    0.5170000195503235,
+    2.061000108718872,
+    0.4729999899864197,
+    0.3840000033378601,
+    0.38999998569488525,
+    0.38999998569488525,
+    1.2519999742507935,
+    0.42800000309944153,
+    0.382999986410141,
+    0.28999999165534973,
+    0.49300000071525574,
+    1.784000039100647,
+    0.36000001430511475,
+    0.42800000309944153,
+    1.784000039100647,
+    0.49000000953674316,
+    0.257999986410141,
+    0.382999986410141,
+    1.6929999589920044,
+    0.36000001430511475,
+    1.777999997138977,
+    0.4790000021457672,
+    1.7799999713897705,
+    0.36000001430511475,
+    0.4790000021457672,
+    0.531000018119812,
+    0.45899999141693115,
+    0.28999999165534973,
+    1.784000039100647,
+    0.257999986410141,
+    0.28999999165534973,
+    0.4129999876022339,
+    1.1510000228881836,
+    1.7790000438690186,
+    0.36000001430511475,
+    0.4129999876022339,
+    0.49000000953674316,
+    0.414000004529953,
+    1.8200000524520874,
+    0.27000001072883606,
+    1.1699999570846558,
+    1.7649999856948853,
+    0.4790000021457672,
+    0.414000004529953,
+    1.4589999914169312,
+    0.32199999690055847,
+    1.784000039100647,
+    2.061000108718872,
+    0.49300000071525574,
+    0.414000004529953,
+    1.7799999713897705
+   ],
+   "est": [
+    0.41600000858306885,
+    0.4020000100135803,
+    1.6629999876022339,
+    1.6970000267028809,
+    0.2630000114440918,
+    1.1959999799728394,
+    1.6410000324249268,
+    1.909999966621399,
+    0.38600000739097595,
+    1.7350000143051147,
+    1.121999979019165,
+    0.23899999260902405,
+    1.690999984741211,
+    0.37700000405311584,
+    1.7910000085830688,
+    1.190000057220459,
+    0.4620000123977661,
+    0.5,
+    0.4169999957084656,
+    0.49300000071525574,
+    0.527999997138977,
+    0.32100000977516174,
+    0.3479999899864197,
+    1.815000057220459,
+    1.6269999742507935,
+    0.5260000228881836,
+    1.593999981880188,
+    1.7730000019073486,
+    0.3709999918937683,
+    0.4259999990463257,
+    1.555999994277954,
+    1.7309999465942383,
+    1.625,
+    0.46799999475479126,
+    1.5149999856948853,
+    1.5889999866485596,
+    1.1859999895095825,
+    1.8300000429153442,
+    1.5880000591278076,
+    1.6109999418258667,
+    1.6510000228881836,
+    0.45399999618530273,
+    1.3559999465942383,
+    0.3449999988079071,
+    0.46799999475479126,
+    1.6729999780654907,
+    0.4729999899864197,
+    0.5189999938011169,
+    0.531000018119812,
+    1.7699999809265137,
+    1.468000054359436,
+    1.7699999809265137,
+    1.472000002861023,
+    1.6519999504089355,
+    1.784999966621399,
+    0.5630000233650208,
+    1.8609999418258667,
+    0.5019999742507935,
+    0.3540000021457672,
+    1.6710000038146973,
+    0.4869999885559082,
+    0.31700000166893005,
+    1.4630000591278076,
+    1.437999963760376,
+    1.9079999923706055,
+    1.5609999895095825,
+    1.2109999656677246,
+    1.8949999809265137,
+    1.7089999914169312,
+    0.4729999899864197,
+    0.5540000200271606,
+    1.2569999694824219,
+    1.5460000038146973,
+    1.156000018119812,
+    1.2369999885559082,
+    0.3140000104904175,
+    0.46799999475479126,
+    0.40299999713897705,
+    1.7940000295639038,
+    1.4249999523162842,
+    1.7269999980926514,
+    1.715000033378601,
+    0.35600000619888306,
+    1.6349999904632568,
+    1.2899999618530273,
+    1.24399995803833,
+    1.7400000095367432,
+    0.42399999499320984,
+    1.3919999599456787,
+    1.687999963760376,
+    1.253000020980835,
+    1.7280000448226929,
+    1.562999963760376,
+    1.6649999618530273,
+    1.4529999494552612,
+    0.32899999618530273,
+    1.215999960899353,
+    0.4300000071525574,
+    1.8170000314712524,
+    1.7640000581741333,
+    1.3930000066757202,
+    0.36899998784065247,
+    0.5189999938011169,
+    1.7630000114440918,
+    1.6699999570846558,
+    1.6440000534057617,
+    0.029999999329447746,
+    0.4830000102519989,
+    1.2699999809265137,
+    0.4790000021457672,
+    0.47699999809265137,
+    0.4009999930858612,
+    1.6150000095367432,
+    0.4869999885559082,
+    1.7740000486373901,
+    0.38999998569488525,
+    1.593999981880188,
+    1.7050000429153442,
+    1.1720000505447388,
+    0.4390000104904175,
+    0.31299999356269836,
+    0.39899998903274536,
+    1.621999979019165,
+    0.49300000071525574,
+    0.23999999463558197,
+    0.028999999165534973,
+    1.4819999933242798,
+    1.8279999494552612,
+    1.5410000085830688,
+    1.4520000219345093,
+    0.25200000405311584,
+    0.25200000405311584,
+    0.460999995470047,
+    1.3739999532699585,
+    1.74399995803833,
+    0.03099999949336052,
+    0.4740000069141388,
+    1.6629999876022339,
+    1.3530000448226929,
+    1.5850000381469727,
+    0.43700000643730164,
+    1.527999997138977,
+    0.37599998712539673,
+    0.3790000081062317,
+    0.41200000047683716,
+    1.7350000143051147,
+    0.02800000086426735,
+    1.7269999980926514,
+    0.42899999022483826,
+    0.43299999833106995,
+    0.3310000002384186,
+    1.1649999618530273,
+    0.40700000524520874,
+    1.6829999685287476,
+    1.715000033378601,
+    0.41100001335144043,
+    1.7300000190734863,
+    0.40700000524520874,
+    1.8289999961853027,
+    1.6549999713897705,
+    0.5099999904632568,
+    1.3910000324249268,
+    0.3970000147819519,
+    1.781999945640564,
+    1.906999945640564,
+    1.4270000457763672,
+    0.3269999921321869,
+    0.38499999046325684,
+    1.815999984741211,
+    0.4059999883174896,
+    1.75,
+    1.1039999723434448,
+    0.37599998712539673,
+    1.565000057220459,
+    1.7519999742507935,
+    1.86899995803833,
+    0.46399998664855957,
+    1.8769999742507935,
+    1.6410000324249268,
+    0.4309999942779541,
+    1.3359999656677246,
+    1.5080000162124634,
+    1.684999942779541,
+    1.8079999685287476,
+    0.40700000524520874,
+    1.847000002861023,
+    1.3029999732971191,
+    1.6890000104904175,
+    1.371999979019165,
+    0.4050000011920929,
+    1.628000020980835,
+    0.48399999737739563,
+    1.944000005722046,
+    1.340999960899353,
+    1.1770000457763672,
+    0.4699999988079071,
+    1.3619999885559082,
+    0.4699999988079071,
+    1.6890000104904175,
+    0.48899999260902405,
+    0.44200000166893005,
+    0.5809999704360962,
+    1.2879999876022339,
+    0.44699999690055847,
+    1.2899999618530273,
+    1.6749999523162842,
+    0.49900001287460327,
+    0.44600000977516174,
+    1.6970000267028809,
+    0.4650000035762787,
+    1.3259999752044678,
+    1.3589999675750732,
+    0.3700000047683716,
+    1.2020000219345093,
+    1.7699999809265137,
+    0.2409999966621399,
+    0.4449999928474426,
+    1.815000057220459,
+    0.29899999499320984,
+    1.7200000286102295,
+    1.531999945640564,
+    0.33000001311302185,
+    0.33399999141693115,
+    0.5099999904632568,
+    1.4579999446868896,
+    0.4350000023841858,
+    1.7610000371932983,
+    1.25600004196167,
+    0.3959999978542328,
+    0.43700000643730164,
+    0.4869999885559082,
+    0.45899999141693115,
+    1.1779999732971191,
+    0.2290000021457672,
+    1.940999984741211,
+    1.6399999856948853,
+    1.6790000200271606,
+    0.2160000056028366,
+    0.4230000078678131,
+    1.6690000295639038,
+    1.6469999551773071,
+    1.7979999780654907,
+    0.4180000126361847,
+    1.6859999895095825,
+    0.4729999899864197,
+    0.46000000834465027,
+    1.5679999589920044,
+    0.47200000286102295,
+    1.6959999799728394,
+    0.5419999957084656,
+    1.8700000047683716,
+    0.5009999871253967,
+    0.46799999475479126,
+    0.48399999737739563,
+    0.4970000088214874,
+    1.1039999723434448,
+    0.414000004529953,
+    0.37599998712539673,
+    0.3230000138282776,
+    0.4300000071525574,
+    1.3170000314712524,
+    0.3529999852180481,
+    0.4490000009536743,
+    1.746000051498413,
+    0.49000000953674316,
+    0.2840000092983246,
+    0.421999990940094,
+    1.965999960899353,
+    0.3370000123977661,
+    1.690999984741211,
+    0.41100001335144043,
+    1.7660000324249268,
+    0.3529999852180481,
+    0.5189999938011169,
+    0.5,
+    0.44600000977516174,
+    0.42800000309944153,
+    1.746000051498413,
+    0.28999999165534973,
+    0.3310000002384186,
+    0.4390000104904175,
+    1.36899995803833,
+    1.6660000085830688,
+    0.35499998927116394,
+    0.4449999928474426,
+    0.4449999928474426,
+    0.43299999833106995,
+    1.7109999656677246,
+    0.2759999930858612,
+    1.3609999418258667,
+    1.687999963760376,
+    0.40400001406669617,
+    0.44600000977516174,
+    1.7319999933242798,
+    0.3179999887943268,
+    1.871000051498413,
+    1.8339999914169312,
+    0.5329999923706055,
+    0.38600000739097595,
+    1.8329999446868896
+   ],
+   "scene": [
+    "room",
+    "room",
+    "hall",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "room",
+    "room",
+    "room",
+    "room",
+    "room",
+    "room",
+    "room",
+    "hall",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "room",
+    "room",
+    "hall",
+    "hall",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "hall",
+    "hall",
+    "hall",
+    "hall",
+    "hall",
+    "room",
+    "room",
+    "room",
+    "room",
+    "hall",
+    "room",
+    "room",
+    "room",
+    "hall",
+    "hall",
+    "hall",
+    "hall",
+    "hall",
+    "hall",
+    "room",
+    "hall",
+    "room",
+    "room",
+    "hall",
+    "room",
+    "room",
+    "hall",
+    "hall",
+    "hall",
+    "hall",
+    "hall",
+    "hall",
+    "hall",
+    "room",
+    "room",
+    "hall",
+    "hall",
+    "hall",
+    "hall",
+    "room",
+    "room",
+    "room",
+    "hall",
+    "hall",
+    "hall",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "hall",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "hall",
+    "hall",
+    "hall",
+    "hall",
+    "hall",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "hall",
+    "room",
+    "room",
+    "hall",
+    "hall",
+    "hall",
+    "room",
+    "room",
+    "hall",
+    "room",
+    "room",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "hall",
+    "room",
+    "room",
+    "room",
+    "hall",
+    "room",
+    "room",
+    "room",
+    "hall",
+    "hall",
+    "hall",
+    "hall",
+    "room",
+    "room",
+    "room",
+    "hall",
+    "hall",
+    "room",
+    "room",
+    "hall",
+    "hall",
+    "hall",
+    "room",
+    "hall",
+    "room",
+    "room",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "room",
+    "room",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "hall",
+    "room",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "room",
+    "room",
+    "hall",
+    "hall",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "hall",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "hall",
+    "hall",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "hall",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "room",
+    "room",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "room",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "room",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "room",
+    "room",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "room",
+    "room",
+    "room",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "hall",
+    "room",
+    "room",
+    "hall",
+    "hall",
+    "hall",
+    "room",
+    "hall",
+    "room",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "room",
+    "room",
+    "room",
+    "room",
+    "hall",
+    "room",
+    "room",
+    "room",
+    "room",
+    "hall",
+    "room",
+    "room",
+    "hall",
+    "room",
+    "room",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "room",
+    "room",
+    "room",
+    "room",
+    "room",
+    "hall",
+    "room",
+    "room",
+    "room",
+    "hall",
+    "hall",
+    "room",
+    "room",
+    "room",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "room",
+    "room",
+    "hall",
+    "room",
+    "hall",
+    "hall",
+    "room",
+    "room",
+    "hall"
+   ]
+  },
+  "by_scene": {
+   "room": 0.06140647456049919,
+   "hall": 0.17804625630378723
+  },
+  "nmse_waveform_db": 2.352498908141164,
+  "nmse_edc_db": -13.239316414692693,
+  "edc_mae_db": 3.1561913473148038,
+  "edr_mae_db": 1.1574254019563355,
+  "base_nmse_waveform_db": 0.8901647265401232,
+  "base_nmse_edc_db": -0.035287682078718886,
+  "base_edc_mae_db": 35.922822813469125,
+  "base_edr_mae_db": 7.252218875001759
+ },
+ "asr": {
+  "original (dry)": {
+   "wer": 0.07965860597439545,
+   "cer": 0.048336650554449814,
+   "n": 128
+  },
+  "original (in room)": {
+   "wer": 0.19487908961593173,
+   "cer": 0.12141029286323571,
+   "n": 128
+  },
+  "reconstruction (dry input)": {
+   "wer": 0.07396870554765292,
+   "cer": 0.038100653966448676,
+   "n": 128
+  },
+  "reconstruction (in-room input)": {
+   "wer": 0.26884779516358465,
+   "cer": 0.17742394085868637,
+   "n": 128
+  },
+  "after speaker swap": {
+   "wer": 0.27453769559032715,
+   "cer": 0.17600227466590845,
+   "n": 128
+  },
+  "after style swap": {
+   "wer": 0.3413940256045519,
+   "cer": 0.2280352573215809,
+   "n": 128
+  },
+  "after background swap": {
+   "wer": 0.4395448079658606,
+   "cer": 0.31703156098947965,
+   "n": 128
+  },
+  "full reconstruction (room re-rendered)": {
+   "wer": 0.3755334281650071,
+   "cer": 0.25476258174580607,
+   "n": 128
+  },
+  "reconstruction, unseen sentence": {
+   "wer": 0.14173228346456693,
+   "cer": 0.07281553398058252,
+   "n": 22
+  }
+ },
+ "reconstruction": {
+  "pesq": 1.184359353967011,
+  "stoi": 0.542260102396238,
+  "mcd": 3.55864893790509,
+  "sisnr": -33.831744618713856,
+  "f0_corr": 0.5833991321061196,
+  "pesq_voc": 1.9782872591167688,
+  "stoi_voc": 0.7902689514121266,
+  "mcd_voc": 1.4132557846697753,
+  "sisnr_voc": -23.85170505940914
+ },
+ "swap_matrix": {
+  "nothing": {
+   "content": 0.0390625,
+   "speaker": 0.0703125,
+   "style": 0.0234375,
+   "scene": 0.0234375
+  },
+  "content": {
+   "content": 0.9140625,
+   "speaker": 0.2890625,
+   "style": 0.125,
+   "scene": 0.0546875
+  },
+  "speaker": {
+   "content": 0.015625,
+   "speaker": 0.59375,
+   "style": 0.0625,
+   "scene": 0.0078125
+  },
+  "style": {
+   "content": 0.078125,
+   "speaker": 0.265625,
+   "style": 0.828125,
+   "scene": 0.0546875
+  },
+  "scene": {
+   "content": 0.0234375,
+   "speaker": 0.0859375,
+   "style": 0.0546875,
+   "scene": 0.890625
+  }
+ },
+ "swap_n": 128,
+ "voice_swap_by_gender_pair": {
+  "same": {
+   "follow": 0.559322033898305,
+   "n": 59
+  },
+  "different": {
+   "follow": 0.6231884057971014,
+   "n": 69
+  }
+ },
+ "transcripts": {
+  "original (dry)": [
+   [
+    "the surface is slick",
+    "that surface is slick"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "the surface is slick",
+    "the service is slick"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow will be cold"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what this is about"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "just a little bit of clock"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i was like a new one o'clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i'm in like a new alarm clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "don't forget a jacket",
+    "don"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop for a couple of minutes"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow it will be cold"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll start in a couple of minutes"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like to do a long clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we will stop in a couple of minutes"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow would be cold"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's only going to clap"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow will be cold"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i want my way to the meeting"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "it's eleven o'clock",
+    "until eleven o'clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow it will be cold"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i want my way to the meeting"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what this is about"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow it will be cold"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane just almost full"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's a lot of our blood"
+   ],
+   [
+    "the surface is slick",
+    "the service is slick"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "i'll stop in a couple of minutes"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what this is about"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i look like a newborn clock"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow i'll be cold"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ]
+  ],
+  "original (in room)": [
+   [
+    "the surface is slick",
+    "that surface is slick"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "that is exactly what happened",
+    "that was exactly what happened"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll start the performance"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "the airplane is almost full",
+    "we are going to go"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's a little bit of a clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll start in a couple of minutes"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "the surface is slick",
+    "the service is slick"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow i'll be back"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like you to alone fuck"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "the surface is slick",
+    "the surface is like"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what this is about"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's a little bit bad"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor so far here"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i was like a new one talk"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i've been liking you alarm clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that's exactly what happened"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget it jacket"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's another clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "it stopped for a few minutes"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow we're going home"
+   ],
+   [
+    "i think i've seen this before",
+    "i've been producing this before"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow it will be cold"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll start in a couple of minutes"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like to do more on the part"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we will stop in a couple of minutes"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i'm not just a porn man"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow will be cold"
+   ],
+   [
+    "it's eleven o'clock",
+    "in turn i'm going to clap"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow will be cold"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i want my way to the meeting"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i have played a new award clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm off my way to the meter"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget to check"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i am doctor's appointment"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "and tomorrow and we'll be back"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i want my way to clean"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what this is about"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow it will be cold"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "the airplane is almost full",
+    "the air kind of almost full"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "that is exactly what happened",
+    "the distance is like the water"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have that disappointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's a lot of our water"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slicked"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "i'll stop in a couple of minutes"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what this is about"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new one more time"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a dog on something next"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's a eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's a moment a clock"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow we cold"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ]
+  ],
+  "reconstruction (dry input)": [
+   [
+    "the surface is slick",
+    "that surface is slick"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened my son"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget and jack it"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "was not been a couple of minutes"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "the surface is slick",
+    "the service is slick"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow will be cold"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "the surface is slick",
+    "the surface is blank"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what this is about"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like an alarm clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "nothing like a new alarm clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget it jack"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "the airplane is almost full",
+    "the air kite is almost full"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's a load of luck"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop for a couple of minutes"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow it will be cold"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow it will be cold"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop at a couple of minutes"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll start in a couple of minutes"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "those stopped in a couple of minutes"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like to do a long clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow it would be cold"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow it will be cold"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget to check it"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like to do a alarm clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow it will be cold"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i want that way to the meeting"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what this is about it"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow it will be cold"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "the airplane is almost full",
+    "the air kind of almost full"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick and"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "well i'll stop in a couple of minutes"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what this is about"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a noodle alarm clock"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow will be cold"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ]
+  ],
+  "reconstruction (in-room input)": [
+   [
+    "the surface is slick",
+    "math surfaces slick"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened here"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "the saga were minutes"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "don't forget a jacket",
+    "go for gill and jacket"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost closed"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "was on this in a minute"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "the surface is slick",
+    "the service is in slick"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow we're good"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm pouring our way to meeting"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "the surface is slick",
+    "the service is slick"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what lizzie is about"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's only a clock"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i want a new whole arm clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "they like a new alarm clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that opinion donnie what happened"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jackass"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "they got a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "don't forget a jacket",
+    "don"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "it's not really able to date us"
+   ],
+   [
+    "that is exactly what happened",
+    "that is a back rule that happened"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "made in tomorrow it will be in cold"
+   ],
+   [
+    "i think i've seen this before",
+    "i can't answer this before"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow it will be cold"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll start for a couple of minutes"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened there"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget and check it"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "this back is all many a crew septice"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "tefro stopped in a couple of nits"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like new alarm clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in an upple of minutes"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i am a doctor's appointment"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe it's a lot of it went to huddle"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's island at a clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "the airplane is almost full",
+    "here plane is almost full"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would light a new alarm clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow will be cold"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i want my way to the meeting"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i and i will do a 1 o'clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "the soft and cobbled minutes"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm all about to be here"
+   ],
+   [
+    "the surface is slick",
+    "the surface is select"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "don't forget a jacket",
+    "tell me again you see"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i'm a doctor's a pleasure"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before my husband"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i'll lend you a long clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow way but i don't have luck"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the eating"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what this is about"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe some more of it will be cold"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "the airplane is almost full",
+    "the air kind of symbols full"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget to jacket"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like to do a lot"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is a slightly mad"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think have doctors women"
+   ],
+   [
+    "it's eleven o'clock",
+    "that's what"
+   ],
+   [
+    "the surface is slick",
+    "the surface is somewhere in"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "and we'll stop in a couple of minutes"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what this is about"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i was like a new old and clocked"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "those now get a couple of minutes"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "it was an honor we called"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ]
+  ],
+  "after speaker swap": [
+   [
+    "the surface is slick",
+    "that surface is slick"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "the song a wurminous"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop at a couple of minutes"
+   ],
+   [
+    "don't forget a jacket",
+    "oh for gilly jacket"
+   ],
+   [
+    "i would like a new alarm clock",
+    "how was like a new alarm clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost follow"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "wasabi's old minutes"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i had a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "the surface is slick",
+    "the service is in slag"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow it would"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would light a new alarm clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm pouring our way to meeting"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "i wonder what this is about",
+    "i wanna know what lissie's about"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's over the clock"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i'm an 18 year old arm clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "the maylegan new alarm clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that i think you're done with me what happened"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget how jack is"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is done as full"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "they have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget it the jacket"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "there's no real worth any of this"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "made in tomorrow it was in cold"
+   ],
+   [
+    "i think i've seen this before",
+    "here's into this before"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow it will be cold"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop the couple of minutes"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened there"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget and check it"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "the spec is called mini acrosyct"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we're stopping a couple of minutes"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "tepo stopped in a couple of nits"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like new alarm clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in an apple of minutes"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i have a doctor's appointment"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe it's a lot of the web model"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's a lightning o'clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would light a new alarm clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow will be cold"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i want my way to the meeting"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i am tired when do a one o'clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "the second couple minutes"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i know all the way to be here"
+   ],
+   [
+    "the surface is slick",
+    "the service is select"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "don't forget a jacket",
+    "totally again that's it"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i had a doctor's a pleasure"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before my head"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i went to a lock lock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow way but i don't look"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what this is about"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe some more that will be cold"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane assembles to full"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget to jack it"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alliance"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is a slightly rat"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think have doctors who i make"
+   ],
+   [
+    "it's eleven o'clock",
+    "i love it"
+   ],
+   [
+    "the surface is slick",
+    "the surface is select and"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "and it will stop in a couple of minutes"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what this is about"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i was like a new old and clocked"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "the south in a couple of minutes"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "it was tomorrow we called"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplay is almost full"
+   ]
+  ],
+  "after style swap": [
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "the surface is slick",
+    "the surface is too slick"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "finally i have a tardis appointment"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "the saga were managed"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop at a couple of minutes"
+   ],
+   [
+    "don't forget a jacket",
+    "close your daily jacket"
+   ],
+   [
+    "i would like a new alarm clock",
+    "how it let the new alarm clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is all squall"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "what's on this level minutes"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i had a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "the surface is slick",
+    "the surface link"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "the surface is slick",
+    "the surface is athletic"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost no"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow is good"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i was like a new alarm clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm pouring clarply to me"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "the surface is slick",
+    "the service is slick"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what lacey is about"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's under fire"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a dog to support me"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i have an 18 year old arm clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "nothing like a new alarm go back"
+   ],
+   [
+    "that is exactly what happened",
+    "that i think it's all you would have it"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jackass"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll start in a couple of minutes"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is not a special"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "they have a donders appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget it the jacket"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "to narva with the s"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "mating to our way to begin cloud"
+   ],
+   [
+    "i think i've seen this before",
+    "i've seen this before"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow it will be cold"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll start at like 100 minutes"
+   ],
+   [
+    "that is exactly what happened",
+    "with act is exactly what happened"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget it jacket"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "the sabbat is more of a many a person"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget attack it"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "well we'll start in a couple of minutes"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "the bros stopped in a couple of minutes"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like to do what i'm like"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a dual arm clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "you'll stop in an upper minutes"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe it's a little bit of a bad car"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow will be cold"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i want my way to the meeting"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i am not a one lock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "the simon donald minutes"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would light a new alumalarm clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm a hollywood mirror"
+   ],
+   [
+    "the surface is slick",
+    "the service is slick"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "don't forget a jacket",
+    "now we're getting a send"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i'm a doctor's a pleasant"
+   ],
+   [
+    "the surface is slick",
+    "the surface of this lake"
+   ],
+   [
+    "it's eleven o'clock",
+    "is eleven o'clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before my"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i let you a lot clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "i need a more way for the other person"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the end"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what this is about"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "ladies among all that believe whole"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost in full"
+   ],
+   [
+    "the airplane is almost full",
+    "fear kind of sounds before"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new volite"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is just slippily whaat"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor appointment"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think have dr boyman"
+   ],
+   [
+    "it's eleven o'clock",
+    "that's what i think"
+   ],
+   [
+    "the surface is slick",
+    "the service gets so wet and"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we have real stock and a couple of minutes"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what this is about"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i was like a new old hen clocked"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "i thought now i'm gonna couple the minutes"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "it's a famous tomorrow we call"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full there"
+   ]
+  ],
+  "after background swap": [
+   [
+    "the surface is slick",
+    "that surface is slick"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "that is exactly what happened",
+    "that is a step that we would have it here"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doc is appointed"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "the song it were minutes"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "don't forget a jacket",
+    "go for daily chapter"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airpies almost crawl"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "wasam is in the minutes"
+   ],
+   [
+    "i would like a new alarm clock",
+    "shh shh i would like a new all time clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i am all my way to the meeting"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slag"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "the surface is slick",
+    "the"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow i'll get back"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm for our way to be"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i can doctor the appointment"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a little alarm clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what this is about"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's not required"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a job to support"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a job to support"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i will make a move on"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i think i can do alarm clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that opinion doesn't mean what happened"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget to check guys"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a chapter"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we will stop will stop"
+   ],
+   [
+    "the airplane is almost full",
+    "the earth is almost full"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "they have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget about that"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "it's not really able to date us"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow we'll be getting home"
+   ],
+   [
+    "i think i've seen this before",
+    "i'm panicking this before"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow it will be cold"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop for about a minute"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget in the chat"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "it is back as well many of the crews"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget to check"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost home"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "let's stop the medical evidence"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "if you'll stop then i'll pull this"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like you alone"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like to be with our plan"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "he'll stop in a bubble of minutes"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i don't just want"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe it's a lot of it with a panel"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's time for the clock"
+   ],
+   [
+    "the airplane is almost full",
+    "dear things almost fall"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "the airplane is almost full",
+    "here clean this almost full"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow will be cold"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i want my way to the meeting"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i am a little un lock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "some kind of business"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a view of our talk"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i know i'm in here"
+   ],
+   [
+    "the surface is slick",
+    "the surface is select"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "don't forget a jacket",
+    "tell me again that's it"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have doctors pleasant"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before but i think i've seen this before but i think i've seen this before but i think i've seen this before but i think i've seen this before but i"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i want to go out"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "this is a marway in the left"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on the way to the end"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what this is about"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe some other will be cold"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a number one call"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "the airplane is almost full",
+    "here comes alice voll"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like to do a lot"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is slightly mad"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "that's welcome"
+   ],
+   [
+    "the surface is slick",
+    "the surface is somewhere in"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "and we'll stop and go to the winners"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what this is about"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i will light a new alarm clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's a little guy"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i was like a new old man cop"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's alone a clock"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "and they got the doctor's appointment"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "those sounds have a little madness"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "it was not only cold"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost cold"
+   ]
+  ],
+  "full reconstruction (room re-rendered)": [
+   [
+    "the surface is slick",
+    "that surface is slick"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "that is exactly what happened",
+    "that means it's a satellite or a satellite"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i am a doc is avoided"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "the salka movement"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget to check it"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like to leave a long clock"
+   ],
+   [
+    "the airplane is almost full",
+    "dear my dogs are all alone"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "the song is in a minute"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "the surface is slick",
+    "the surface has been slick"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost home"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like you a lot"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "and for our way to the meeting"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "the surface is slick",
+    "the surface is clear"
+   ],
+   [
+    "i wonder what this is about",
+    "i want to open this into the back"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's all in the car"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a job to support"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i will take you to alarm clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "now they might do alarm clock"
+   ],
+   [
+    "that is exactly what happened",
+    "better thing if donnie would happen"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget about jack miss"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is gonna look full"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "they have a doctor's appointment"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget the jacket"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "there's no hope for this"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "making god are doing the whole"
+   ],
+   [
+    "i think i've seen this before",
+    "i'm panicking this before"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow it will be cold"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop for a couple of minutes"
+   ],
+   [
+    "that is exactly what happened",
+    "that's a separate look after"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget and check it"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "the stock is all 1 00 per second"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "let's stop in a couple of minutes"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "taro's stock in a couple of myths"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like you to offer"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "he'll stop in a couple of minutes"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i am a doctor support"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "thank you so much for coming"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's at the o'clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i am a doctor disappointed"
+   ],
+   [
+    "the airplane is almost full",
+    "here the plane is almost full"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow will be cold"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i want my way to the meeting"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i'm in front of the middle of the clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is exactly what happened"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "the silent cava minutes"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i don't want to be near"
+   ],
+   [
+    "the surface is slick",
+    "the service is select"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to the meeting"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "don't forget a jacket",
+    "tony and you too"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i'm a doctor's a pleasant"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i went into a long clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "i need you to go out right in the middle of the day"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i'm on my way to the meeting",
+    "i'm on my way to me"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what this is about"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "maybe tomorrow it will be cold"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ],
+   [
+    "the airplane is almost full",
+    "here kind this up was full"
+   ],
+   [
+    "don't forget a jacket",
+    "dafranic jacket"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like to do a lot"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "that is exactly what happened",
+    "that is a certain man"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have doctors women"
+   ],
+   [
+    "it's eleven o'clock",
+    "that's what"
+   ],
+   [
+    "the surface is slick",
+    "the surface is wet"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "i am stopped and i will go with the minutes"
+   ],
+   [
+    "i wonder what this is about",
+    "i wonder what this is about"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor's appointment"
+   ],
+   [
+    "the surface is slick",
+    "the surface is slick"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i would like a new alarm clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's eleven o'clock"
+   ],
+   [
+    "i would like a new alarm clock",
+    "i was like a new old and clapped"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "i think i have a doctor supplement"
+   ],
+   [
+    "i think i've seen this before",
+    "i think i've seen this before"
+   ],
+   [
+    "it's eleven o'clock",
+    "get your lemons off"
+   ],
+   [
+    "it's eleven o'clock",
+    "it's alone a clock"
+   ],
+   [
+    "i think i have a doctor's appointment",
+    "and they got the doctors involved"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "it's now going to couple of minutes"
+   ],
+   [
+    "maybe tomorrow it will be cold",
+    "they were smart and we called"
+   ],
+   [
+    "the airplane is almost full",
+    "the airplane is almost full"
+   ]
+  ],
+  "reconstruction, unseen sentence": [
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget and jack it"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "was not been a couple of minutes"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget it jack"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop for a couple of minutes"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop at a couple of minutes"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll start in a couple of minutes"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "those stopped in a couple of minutes"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget to check it"
+   ],
+   [
+    "don't forget a jacket",
+    "don't forget a jacket"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "well i'll stop in a couple of minutes"
+   ],
+   [
+    "we'll stop in a couple of minutes",
+    "we'll stop in a couple of minutes"
+   ]
+  ]
+ },
+ "description": {
+  "bleu4": 75.2380977784373,
+  "gender_acc": 0.875,
+  "emotion_acc": 0.3984375,
+  "scene_acc": 0.9609375,
+  "examples": [
+   {
+    "ref": "A male speaker saying 'the surface is slick' in a disgusted tone in a small room.",
+    "hyp": "A male speaker saying 'math surfaces slick' in a sad tone in a small room."
+   },
+   {
+    "ref": "A female speaker saying 'i think i have a doctor's appointment' in a neutral tone in a noisy street.",
+    "hyp": "A female speaker saying 'i think i have a doctor's appointment' in a neutral tone in a noisy street."
+   },
+   {
+    "ref": "A male speaker saying 'i'm on my way to the meeting' in a neutral tone in a small room.",
+    "hyp": "A male speaker saying 'i'm on my way to the meeting' in a disgusted tone in a small room."
+   },
+   {
+    "ref": "A male speaker saying 'the surface is slick' in a disgusted tone in a large hall.",
+    "hyp": "A male speaker saying 'the surface is slick' in a disgusted tone in a large hall."
+   },
+   {
+    "ref": "A male speaker saying 'the airplane is almost full' in a fearful tone in a small room.",
+    "hyp": "A male speaker saying 'the airplane is almost full' in a fearful tone in a noisy street."
+   },
+   {
+    "ref": "A male speaker saying 'i think i've seen this before' in a sad tone in a large hall.",
+    "hyp": "A female speaker saying 'i think i've seen this before' in a disgusted tone in a large hall."
+   },
+   {
+    "ref": "A female speaker saying 'that is exactly what happened' in a disgusted tone in a large hall.",
+    "hyp": "A female speaker saying 'that is exactly what happened here' in a disgusted tone in a large hall."
+   },
+   {
+    "ref": "A female speaker saying 'i think i have a doctor's appointment' in a happy tone in a small room.",
+    "hyp": "A female speaker saying 'i think i have a doctor's appointment' in a sad tone in a small room."
+   }
+  ],
+  "bertscore_f1": null
+ },
+ "minutes": 38.053181326389314,
+ "gender_swap": {
+  "follow": 0.92,
+  "n": 100,
+  "classifier_on_real_audio": 0.98,
+  "rebuilt_keeps_own_gender": 0.97
+ }
+}

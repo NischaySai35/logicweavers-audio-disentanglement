@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+.venv/
+venv/
+data/
+pretrained/
+checkpoints/ablation.pt
+*.tmp.*
+checkpoints/fmad_dec.pt
+checkpoints/dec_resume.pt

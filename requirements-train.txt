@@ -1,0 +1,11 @@
+# training and evaluation, on top of requirements.txt
+-r requirements.txt
+pyroomacoustics
+scikit-learn
+piper-tts
+jiwer
+pystoi
+sacrebleu
+matplotlib
+pytest
+pesq                 # needs a C compiler; evaluate.py cannot run without it

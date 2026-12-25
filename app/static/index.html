@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Four-track voice desk</title>
+<style>
+@font-face{font-family:SG;src:url(font.woff2);font-weight:400 900}
+:root{--ink:#1d2148;--soft:#5b6189;--bg:#e6e9f3;--sheet:#fafbff;--rule:#c9cfe3;
+--words:#2b56d6;--voice:#c42a68;--expression:#a65f00;--place:#0b7a67}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.45 SG,system-ui,sans-serif}
+main{max-width:1240px;margin:0 auto;padding:26px 28px 40px}
+h1{font-size:34px;line-height:1.05;font-weight:800;letter-spacing:-.02em;margin:0}
+.intro{color:var(--soft);margin:6px 0 20px;max-width:70ch}
+button,select{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.grid{display:grid;grid-template-columns:172px minmax(0,1fr) minmax(0,1fr);column-gap:14px}
+.src{background:var(--ink);color:#fff;padding:14px 16px 12px;border-radius:4px 4px 0 0}
+.src header{display:flex;gap:8px;align-items:center;margin-bottom:8px;flex-wrap:wrap}
+.src b{font-size:20px;font-weight:800;flex:1 0 100%}.src select{flex:1;min-width:0}
+.src select,.src label,.src button{background:#343a6d;color:#fff;border:0;border-radius:3px;padding:6px 10px;font-size:14px}
+.src label{cursor:pointer}.src input{position:absolute;opacity:0;width:1px}
+.play{font-weight:700;min-width:62px}.rec.on{background:#c42a68}
+canvas{display:block;width:100%}.wv{position:relative}.ph{position:absolute;top:0;bottom:0;width:2px;background:#ffc53d;display:none}
+.name{padding:16px 0 0;border-top:1px solid var(--rule)}
+.name strong{display:block;font-size:22px;font-weight:800;letter-spacing:-.01em}
+.name span{color:var(--soft);font-size:14px;line-height:1.3;display:block}
+.strip{border:0;border-top:1px solid var(--rule);background:var(--sheet);text-align:left;padding:10px 16px 10px;position:relative;opacity:.42;transition:opacity .18s,background .18s;min-height:116px;width:100%}
+.strip:hover{opacity:.75}.strip[aria-pressed=true]{opacity:1;background:color-mix(in srgb,var(--c) 13%,#fff);box-shadow:inset 0 0 0 3px var(--c)}
+.strip p{flex-wrap:wrap;margin:0 0 4px;font-weight:600;font-size:15px;display:flex;justify-content:space-between;gap:10px}
+.strip p em{font-style:normal;color:var(--c);font-weight:800;visibility:hidden;white-space:nowrap}.strip[aria-pressed=true] p em{visibility:visible}
+.out{margin-top:18px;background:var(--ink);color:#fff;border-radius:4px;padding:18px 20px;display:grid;grid-template-columns:172px minmax(0,1fr) 330px;gap:22px;align-items:center}
+.out .go{background:#fff;color:var(--ink);border:0;border-radius:4px;font-weight:800;font-size:20px;padding:20px 14px;width:100%}
+.out .go:disabled{opacity:.5;cursor:default}
+.recipe{font-size:19px;font-weight:650;line-height:1.35;margin:0 0 8px;min-height:2.7em}
+.recipe i{font-style:normal;padding:1px 7px;border-radius:3px;color:#fff;white-space:nowrap}
+.ctl{display:grid;gap:9px;font-size:14px}.ctl label{display:grid;grid-template-columns:104px 1fr 62px;gap:8px;align-items:center}
+.ctl input{accent-color:#fff;width:100%}.ctl select{background:#343a6d;color:#fff;border:0;border-radius:3px;padding:5px 8px;grid-column:2/4}
+.check{margin-top:14px;display:grid;grid-template-columns:172px 1fr;gap:22px;padding:0 20px}
+.check h2{font-size:16px;margin:0;font-weight:800}.check dl{margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.check dt{color:var(--soft);font-size:14px}.check dd{margin:0;font-weight:650;font-size:17px}
+#msg{color:#a3123f;font-weight:600;min-height:1.5em;margin:8px 0 0}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.name{grid-column:1/3}.corner{display:none}.out,.check{grid-template-columns:1fr}.check dl{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><main>
+<h1>One voice note, four separate tracks</h1>
+<p class="intro">Load two recordings. Each is split into words, voice, expression and place. Pick every track from either recording and hear the mix.</p>
+<div class="grid" id="grid"><div class="corner"></div></div>
+<p id="msg" role="status"></p>
+<section class="out"><button class="go" id="go" disabled>Play mix</button>
+<div><p class="recipe" id="recipe">Load both recordings to make a mix.</p><div class="wv"><canvas id="wO" height="64"></canvas><div class="ph"></div></div></div>
+<div class="ctl"><label>Pitch<input type="range" id="pitch" min="-6" max="6" step="1" value="0"><output>0 st</output></label>
+<label>Expression<input type="range" id="range" min="0" max="2" step="0.1" value="1"><output>100%</output></label>
+<label>Place<select id="scene"><option value="">From the recordings</option><option value="0">Dry studio</option><option value="1">Small room</option><option value="2">Large hall</option><option value="3">Noisy street</option></select></label></div></section>
+<section class="check"><h2>What we hear when we analyse the mix again</h2><dl><div><dt>Words</dt><dd id="kW">Not checked yet</dd></div><div><dt>Voice</dt><dd id="kV">Not checked yet</dd></div><div><dt>Place</dt><dd id="kP">Not checked yet</dd></div></dl></section>
+</main><script>
+const T={words:["Words","What is said, as a sequence of 256 learned sound codes"],voice:["Voice","Who is speaking, one 64-number fingerprint"],expression:["Expression","How it is said: pitch and loudness movement"],place:["Place","Where it was recorded: a scene code plus its echo"]};
+const $=s=>document.querySelector(s),st={A:null,B:null,mix:{words:"A",voice:"A",expression:"A",place:"A"},out:null};let ctx,node,seq=0;
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const grid=$("#grid");
+for(const s of"AB"){const d=document.createElement("div");d.className="src";d.innerHTML=`<header><b>Recording ${s}</b><select aria-label="Example for recording ${s}" id="ex${s}"><option value="">Examples</option></select><label>Upload<input type="file" accept="audio/*" id="up${s}"></label><button class="rec" id="rec${s}">Record</button><button class="play" id="play${s}">Play</button></header><div class="wv"><canvas id="w${s}" height="60"></canvas><div class="ph"></div></div>`;grid.append(d)}
+for(const k in T){const n=document.createElement("div");n.className="name";n.innerHTML=`<strong style="color:var(--${k})">${T[k][0]}</strong><span>${T[k][1]}</span>`;grid.append(n);
+ for(const s of"AB"){const b=document.createElement("button");b.className="strip";b.id=k+s;b.style.setProperty("--c",`var(--${k})`);b.setAttribute("aria-pressed",s=="A");b.innerHTML=`<p><span class="cap">Load recording ${s}</span><em>In the mix</em></p><canvas height="56"></canvas>`;b.onclick=()=>{st.mix[k]=s;if(k=="place")$("#scene").value="";press();mix()};grid.append(b)}}
+function press(){for(const k in T)for(const s of"AB")$("#"+k+s).setAttribute("aria-pressed",st.mix[k]==s)}
+function cv(c){const r=devicePixelRatio||1,w=c.clientWidth,h=+c.getAttribute("height")>200?+c.dataset.h:+(c.dataset.h||c.getAttribute("height"));c.dataset.h=h;c.width=w*r;c.height=h*r;c.style.height=h+"px";const g=c.getContext("2d");g.scale(r,r);return[g,w,h]}
+function wave(c,x,col){const[g,w,h]=cv(c);g.fillStyle=col;const n=Math.floor(w/3),q=x.length/n;let pk=.05;for(const v of x)pk=Math.max(pk,Math.abs(v));for(let i=0;i<n;i++){let m=0;for(let j=i*q|0;j<(i+1)*q;j+=4)m=Math.max(m,Math.abs(x[j]||0));const y=Math.max(1,m/pk*h/2);g.fillRect(i*3,h/2-y,2,2*y)}}
+const draw={words(c,z){const[g,w,h]=cv(c),n=z.codes.length;for(let i=0;i<n;i++){const v=z.codes[i];g.fillStyle=css("--words");g.globalAlpha=.25+.75*((v*37)%256)/255;const y=8+((v*73)%256)/255*(h-20);g.fillRect(i*w/n,y,Math.max(1.5,w/n-.6),12)}},
+voice(c,z){const[g,w,h]=cv(c),n=z.spk.length;g.fillStyle=css("--voice");for(let i=0;i<n;i++){const v=Math.max(-1,Math.min(1,z.spk[i]*3));g.globalAlpha=.35+.65*Math.abs(v);g.fillRect(i*w/n,h/2-(v>0?v*h/2:0),w/n-1.2,Math.max(1,Math.abs(v)*h/2))}},
+expression(c,z){const[g,w,h]=cv(c),n=z.pitch.length,X=i=>n<2?0:i*w/(n-1);g.fillStyle=css("--expression");g.globalAlpha=.22;const e0=Math.min(...z.energy),e1=Math.max(...z.energy);g.beginPath();g.moveTo(0,h);z.energy.forEach((e,i)=>g.lineTo(X(i),h-(e-e0)/(e1-e0+.1)*h*.85));g.lineTo(w,h);g.fill();g.globalAlpha=1;g.strokeStyle=css("--expression");g.lineWidth=3;g.lineJoin="round";g.beginPath();z.pitch.forEach((f,i)=>g.lineTo(X(i),h-4-Math.max(0,Math.min(1,Math.log(f/75)/Math.log(420/75)))*(h-8)));g.stroke()},
+place(c,z){const[g,w,h]=cv(c),d=z.decay;g.fillStyle=css("--place");g.globalAlpha=.8;g.fillRect(0,0,5,h);g.beginPath();g.moveTo(0,h);d.t.forEach((t,i)=>g.lineTo(t/2*w*.68,h*(-d.db[i]/60)));g.lineTo(d.t[d.t.length-1]/2*w*.68,h);g.fill();const n=16,x0=w*.72,bw=w*.28/n;g.globalAlpha=.45;z.noise.forEach((v,i)=>{const y=Math.max(1,(v+70)/75*h);g.fillRect(x0+i*bw,h-y,bw-2,y)})}};
+const label={words:z=>z.text?`“${z.text}”`:`${z.codes.length} codes`,voice:z=>`${z.gender=='male'?'Male':'Female'}, resting pitch ${Math.round(z.pitch_hz)} Hz`,expression:z=>`Best guess: ${z.emotion_guesses.map(([w,q])=>`${w} ${Math.round(q*100)}%`).join(", ")}`,place:z=>({studio:"Dry studio",room:"Small room",hall:"Large hall",street:"Noisy street"})[z.scene]+(z.scene=="studio"||z.scene=="street"?"":`, echo ${z.t60.toFixed(1)} s`)};
+const pcm=b=>{const s=atob(b),a=new Int16Array(Uint8Array.from(s,c=>c.charCodeAt(0)).buffer);return Float32Array.from(a,v=>v/32768)};
+function head(id,f){const p=$('#'+id).nextElementSibling;p.style.display=f<0||f>1?'none':'block';p.style.left=f*100+'%'}
+let raf;function play(x,id){ctx??=new AudioContext();node?.stop();cancelAnimationFrame(raf);for(const w of['wA','wB','wO'])head(w,-1);const b=ctx.createBuffer(1,x.length,16000);b.copyToChannel(x,0);node=ctx.createBufferSource();node.buffer=b;node.connect(ctx.destination);node.start();const t0=ctx.currentTime,D=x.length/16000,tick=()=>{const f=(ctx.currentTime-t0)/D;head(id,f);if(f<=1)raf=requestAnimationFrame(tick)};tick()}
+async function post(u,q){const r=await fetch(u,{method:"POST",body:JSON.stringify(q)}),j=await r.json();if(!r.ok)throw Error(j.error);return j}
+async function load(s,q){$("#msg").textContent=`Splitting recording ${s}...`;try{const r=await post("/decompose",{slot:s,...q});st[s]={x:pcm(r.audio),z:r.latents};wave($("#w"+s),st[s].x,"#fff");for(const k in T){const b=$("#"+k+s);b.querySelector(".cap").textContent=label[k](r.latents);draw[k](b.querySelector("canvas"),r.latents)}$("#msg").textContent="";if(st.A&&st.B)await mix()}catch(e){$("#msg").textContent=e.message}}
+async function mix(){if(!st.A||!st.B)return;const me=++seq,sc=$("#scene").value;$("#go").disabled=true;
+ const col=k=>`<i style="background:color-mix(in srgb,var(--${k}) 80%,#fff 12%)">`;
+ $("#recipe").innerHTML=`${col("words")}Words from ${st.mix.words}</i> ${col("voice")}Voice from ${st.mix.voice}</i> ${col("expression")}Expression from ${st.mix.expression}</i> ${col("place")}${sc===""?"Place from "+st.mix.place:$("#scene").selectedOptions[0].text}</i>`;
+ try{const r=await post("/compose",{...st.mix,pitch:+$("#pitch").value,range:+$("#range").value,scene:sc===""?null:+sc});if(me!=seq)return;st.out=pcm(r.audio);wave($("#wO"),st.out,"#fff");$("#go").disabled=false;
+ $("#kW").textContent=r.check.text||"Words not checked";const v=r.check.voice;$("#kV").textContent=v>.5?`Closer to B (${Math.round(v*100)}%)`:`Closer to A (${Math.round(100-v*100)}%)`;$("#kP").textContent=({studio:"Dry studio",room:"Small room",hall:"Large hall",street:"Noisy street"})[r.check.scene];$("#msg").textContent=""}catch(e){$("#msg").textContent=e.message}}
+$("#go").onclick=()=>play(st.out,'wO');
+for(const s of"AB"){$("#play"+s).onclick=()=>st[s]&&play(st[s].x,'w'+s);$("#ex"+s).onchange=e=>e.target.value&&load(s,{example:e.target.value});
+ const send=async blob=>{ctx??=new AudioContext();const b=await ctx.decodeAudioData(await blob.arrayBuffer()),o=new OfflineAudioContext(1,Math.ceil(Math.min(b.duration,10)*16000),16000),n=o.createBufferSource();n.buffer=b;n.connect(o.destination);n.start();const x=(await o.startRendering()).getChannelData(0),u=new Uint8Array(x.buffer);let t="";for(let i=0;i<u.length;i+=8192)t+=String.fromCharCode(...u.subarray(i,i+8192));load(s,{pcm:btoa(t)})};
+ $("#up"+s).onchange=e=>e.target.files[0]&&send(e.target.files[0]);let mr;
+ $("#rec"+s).onclick=async e=>{const b=e.target;if(mr?.state=="recording"){mr.stop();return}try{const m=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false}});mr=new MediaRecorder(m);const c=[];mr.ondataavailable=v=>c.push(v.data);mr.onstop=()=>{m.getTracks().forEach(t=>t.stop());b.textContent="Record";b.classList.remove("on");send(new Blob(c))};mr.start();b.textContent="Stop";b.classList.add("on")}catch{$("#msg").textContent="The browser blocked the microphone. Allow it in the address bar, then press Record again."}}}
+for(const i of["pitch","range","scene"])$("#"+i).onchange=mix;
+$("#pitch").oninput=e=>e.target.nextElementSibling.textContent=(e.target.value>0?"+":"")+e.target.value+" st";$("#range").oninput=e=>e.target.nextElementSibling.textContent=Math.round(e.target.value*100)+"%";
+fetch("/examples").then(r=>r.json()).then(l=>{for(const s of"AB")for(const f of l)$("#ex"+s).add(new Option(f.replace(".wav","").replaceAll("_"," "),f));const p=new URLSearchParams(location.search);if(l.length>1&&!p.has("empty")){$("#exA").value=l[0];$("#exB").value=l[1];load("A",{example:l[0]}).then(()=>load("B",{example:l[1]}))}});
+addEventListener("resize",()=>{for(const s of"AB")if(st[s]){wave($("#w"+s),st[s].x,"#fff");for(const k in T)draw[k]($("#"+k+s+" canvas"),st[s].z)}if(st.out)wave($("#wO"),st.out,"#fff")});
+</script></body></html>
